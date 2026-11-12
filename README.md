@@ -15,3 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 I'm Jaeha, Applied Maths and Data Science undergrad @ UC Berkeley.
+Looking for opportunities in Data Science & Software Engineering.
+
